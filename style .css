@@ -1,0 +1,37 @@
+
+/* F12 ou botão direito do mouse, inspecionar ou CTRL SHIFT I*/
+* {
+    box-sizing: border-box;
+}
+.menu {
+    float: left;
+    width: 20%;
+    text-align: center;
+}
+.menuitem {
+    background-color: #ffc0cb;
+    padding: 8px;
+    margin-top: 7px;
+}
+.main {
+    float: left;
+    width: 60%;
+    padding: 0 20px;
+}
+.right {
+    background-color: #ffc0cb;
+    float: left;
+    width: 20%;
+    padding: 15px;
+    margin-top: 7px;
+    text-align: center;
+}
+@media only screen and (max-width: 620px) {
+    /*Esta linha significa que para apenas midias de tipo screen
+     e com telas te até 620px de largura a regra será aplicado, mesmo que seja uma tv,
+     monitor. Define formatações para diversos dispositivos: celulares, tablets, notebooks, etc...*/
+     .menu, .main, .right
+     {
+        width: 100%;
+     }
+}

@@ -1,0 +1,156 @@
+body {
+    margin: 0px;
+    background-color: #974c0f;
+    position: relative;
+}
+.titulo {
+    float: left;
+    text-align: center;
+    margin-top: 0px;
+    color: #eeb871;
+    padding: 0px; 
+    width: 300px;
+    height: 50px;
+    font-family: 'papyrus' ;
+    font-size: 100px; 
+}
+.imagem {
+        width: 100%;
+        height: 350px;
+        background-image: url(https://steamuserimages-a.akamaihd.net/ugc/912450218524408052/A5E5001775EFD89299EC3B548001C0B54D17A8DD/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true) ;
+        background-size: cover; 
+        background-position: center; 
+        background-repeat: no-repeat;
+        float: none; 
+} 
+ .menumenu{
+    text-align: center;
+    float: left;
+    width: 15%;
+    background-color: #5f3d1d;
+    box-shadow: 5px 10px 10px #201002;
+    border-radius: 20px;
+    margin-top: 100px;
+    margin-right: 15px;
+    margin-left: 0px;
+ }
+ 
+ .menu_i{
+    background-color:  #eeb871;
+    padding: 8px;
+    margin-top: 7px;
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-right: 10px ;
+    margin-bottom: 5px; 
+ }
+ .menu_i2{
+    background-color:  #eeb871;
+    padding: 8px;
+    margin-top: 0px;
+    border-radius: 20px;
+    margin-left: 10px;
+    margin-right: 10px ; 
+    border: 3px solid #5f3d1d;
+    box-shadow: 5px 10px 10px #201002;
+
+ }
+ .main {
+    float: left;
+    width: 10%;
+ }
+ ul {
+    list-style: none;
+    font-family: 'Courier New', Courier, monospace;
+ }
+ ul li{
+    position: relative;
+}
+li ul {
+    position: absolute;
+    display: none;
+    left: 220px;
+    bottom: 0;
+    top: 0;
+}
+ul li a{
+    display: block;
+    text-decoration: none;
+    color: #000000; 
+    padding: 5px; 
+     
+}
+li:hover ul { display: block; }
+ul li a:hover{
+    text-decoration: wavy;
+    font-weight: bold;
+    background: #c7834c;
+    border-radius: 20px ; 
+}
+.Oqé {
+    background-color: #eeb871;
+    float: right;
+    width: 15%;
+    padding: 15px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px; 
+    text-align: center;
+    position: relative;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 20px ; 
+}
+.conteudo {
+    background-color: #eeb871;
+    float: left;
+    width: 1450px;
+    padding: 15px;
+    margin-top: 150px;
+    margin-left: 200px;
+    text-align: left;
+    position: absolute;
+    margin-right: 400px; 
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 20px ; 
+    box-shadow: 5px 10px 10px #201002;
+}
+.topico{
+    width: 1400px;
+    padding-top: 20px;
+    text-align: left;
+    position:relative;
+    margin-left: 15px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.menuh{
+    list-style:none;
+    border: 1px solid;
+    float:none;
+}
+.menuh li{
+    position: relative;
+    float: left;
+    border: 1px solid #000000;
+}
+.menuh li a{
+    color:#333; 
+    text-decoration: none; 
+    padding: 5px 10px ; 
+    border-radius:0px;
+}
+.menuh li a:hover {
+    color:#fff;
+    border-radius: 0px;
+}
+.audio-player{
+    float:right;
+    text-align: right;
+    position: relative;
+    margin-left: 20px;
+    border: 1px #000000 solid;
+    border-radius: 22px;
+}
+.fundo{
+    width: 1900px;
+    height: 450px;
+}
